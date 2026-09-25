@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.knulgbm.cn/sitemap.xml
